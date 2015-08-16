@@ -17,3 +17,5 @@ The [slides](https://github.com/giuseppemag/Functional-programming-course-at-Hog
 * accumulators, tail-recursion, memoization, and continuation passing style
 
 The second module does not, at the time of writing, contain any slides (yet). The [recordings](https://www.youtube.com/playlist?list=PL-yGOsK2iEWhxrwviF__vUr6Vr5BrRNtG) of the course lectures can, instead, be found on YouTube.
+
+[![First lecture](http://img.youtube.com/vi/1NsvdexF0e0/0.jpg)](https://www.youtube.com/watch?v=1NsvdexF0e0&index=1&list=PL-yGOsK2iEWhxrwviF__vUr6Vr5BrRNtG)
