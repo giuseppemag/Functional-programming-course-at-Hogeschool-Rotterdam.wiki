@@ -19,5 +19,19 @@ The [slides](https://github.com/giuseppemag/Functional-programming-course-at-Hog
 The second module does not, at the time of writing, contain any slides (yet). The [recordings](https://www.youtube.com/playlist?list=PL-yGOsK2iEWhxrwviF__vUr6Vr5BrRNtG) of the course lectures can, instead, be found on YouTube.
 
 *Introduction to languages and compilers:*
-[![First lecture](http://img.youtube.com/vi/1NsvdexF0e0/0.jpg)](https://www.youtube.com/watch?v=1NsvdexF0e0)
+[![Missing video](http://img.youtube.com/vi/1NsvdexF0e0/0.jpg)](https://www.youtube.com/watch?v=1NsvdexF0e0)
 
+*Hierarchy of Chomski and lexers:*
+[![Missing video](http://img.youtube.com/vi/sU8a0RCHYmY/0.jpg)](https://www.youtube.com/watch?v=sU8a0RCHYmY)
+
+*Lexing and parsing:*
+[![Missing video](http://img.youtube.com/vi/L1m0Hb5bDNc/0.jpg)](https://www.youtube.com/watch?v=L1m0Hb5bDNc)
+
+*Interpretation:*
+[![Missing video](http://img.youtube.com/vi/SlFdtJV8GUM/0.jpg)](https://www.youtube.com/watch?v=SlFdtJV8GUM)
+
+*Type checking:*
+[![Missing video](http://img.youtube.com/vi/WdjLOEwtAX8/0.jpg)](https://www.youtube.com/watch?v=WdjLOEwtAX8)
+
+*Monads:*
+[![Missing video](http://img.youtube.com/vi/qg7R0e99vRs/0.jpg)](https://www.youtube.com/watch?v=qg7R0e99vRs)
